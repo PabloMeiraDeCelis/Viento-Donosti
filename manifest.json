@@ -1,0 +1,15 @@
+{
+  "name": "Rosa de los Vientos Donostia",
+  "short_name": "Viento Donostia",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0d0d",
+  "theme_color": "#ffd700",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1154/1154854.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
